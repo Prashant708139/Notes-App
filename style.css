@@ -1,0 +1,292 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: #1e1e1e;
+  padding: 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 500px;
+
+  margin: 50px auto 20px;
+
+  padding: 20px;
+
+  border-radius: 12px;
+
+  background-color: #2978e6;
+
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.container h1 {
+  display: flex;
+  align-items: center;
+
+  font-size: 35px;
+  font-weight: 600;
+
+  color: #fff;
+}
+
+.container h1 img {
+  width: 60px;
+  height: 60px;
+
+  margin-right: 10px;
+}
+
+.add-note {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 8px;
+
+  margin-top: 20px;
+
+  padding: 12px 18px;
+
+  border: none;
+  outline: none;
+
+  border-radius: 40px;
+
+  background: #182848;
+
+  color: #fff;
+
+  font-size: 16px;
+  font-weight: 500;
+
+  cursor: pointer;
+
+  transition: 0.3s ease;
+}
+
+.add-note:hover {
+  background: #0f1b38;
+}
+
+.notes-container {
+  width: 100%;
+  max-width: 500px;
+
+  margin: auto;
+}
+
+.input-box {
+  width: 100%;
+
+  min-height: 150px;
+  max-height: 250px;
+
+  margin: 20px auto;
+
+  padding: 20px 70px 20px 20px;
+
+  position: relative;
+
+  border-radius: 10px;
+
+  background-color: rgba(255, 255, 255, 0.1);
+
+  color: #fff;
+
+  outline: none;
+
+  overflow-y: auto;
+  overflow-x: hidden;
+
+  word-wrap: break-word;
+  white-space: pre-wrap;
+
+  line-height: 1.5;
+
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.input-box img {
+  width: 25px;
+  height: 25px;
+
+  position: absolute;
+
+  right: 15px;
+  bottom: 15px;
+
+  cursor: pointer;
+
+  z-index: 100;
+
+  object-fit: contain;
+
+  user-select: none;
+}
+
+.input-box::-webkit-scrollbar {
+  width: 5px;
+}
+
+.input-box::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 10px;
+}
+
+.input-box::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 15px;
+  }
+
+  .container {
+    padding: 18px;
+  }
+
+  .container h1 {
+    font-size: 28px;
+  }
+
+  .container h1 img {
+    width: 50px;
+    height: 50px;
+  }
+
+  .input-box {
+    min-height: 130px;
+  }
+}
+
+/*
+
+* {
+-> sab elements ka default margin aur padding remove kiya h.
+
+box-sizing: border-box;
+-> width aur padding ko proper control karta h.
+
+font-family
+-> pura app ka font set karta h.
+}
+
+
+
+body
+-> body ka dark background set kiya.
+-> screen ke corners se content chipke na isliye padding di.
+}
+
+
+
+.container
+-> blue top section.
+-> max-width responsive banata h.
+-> margin auto se center me aata h.
+-> border-radius corners round karta h.
+-> box-shadow halka shadow deta h.
+}
+
+
+
+.container h1
+-> heading ko flex banaya.
+-> image aur text ek line me aate h.
+-> white color diya.
+}
+
+
+
+.container h1 img
+-> heading image ka size set kiya.
+}
+
+
+
+.add-note
+-> button ko center align kiya.
+-> gap icon aur text ke bich spacing deta h.
+-> border remove kiya.
+-> cursor pointer hand icon show karta h.
+-> transition hover smooth banata h.
+}
+
+
+
+.add-note:hover
+-> hover karne pe button dark ho jata h.
+}
+
+
+
+.notes-container
+-> sare notes ka wrapper.
+-> responsive width di.
+}
+
+
+
+.input-box
+-> editable note box.
+-> width full rakhi.
+-> min-height minimum height rakhta h.
+-> max-height ke baad scroll show karega.
+-> padding-right extra diya taki text delete icon ke niche na jaye.
+-> position relative diya taki delete button isi box ke andar fixed rahe.
+-> overflow-y auto vertical scroll enable karta h.
+-> overflow-x hidden horizontal scroll hata deta h.
+-> word-wrap long text ko next line me bhejta h.
+-> white-space pre-wrap Enter/new line preserve karta h.
+-> line-height text readable banata h.
+}
+
+
+
+.input-box img
+-> delete icon ka size set kiya.
+-> absolute position diya taki fixed rahe.
+-> right aur bottom se chipkaya.
+-> z-index diya taki text ke niche na chala jaye.
+-> user-select none image ko select hone se rokta h.
+}
+
+
+
+::-webkit-scrollbar
+-> scrollbar ki width set karta h.
+}
+
+
+
+::-webkit-scrollbar-thumb
+-> scrollbar ka moving part style karta h.
+}
+
+
+
+::-webkit-scrollbar-track
+-> scrollbar ka background transparent karta h.
+}
+
+
+
+@media (max-width: 600px)
+-> mobile responsive design ke liye use hua.
+
+body padding kam ki.
+
+container padding kam ki.
+
+heading aur image ka size chhota kiya.
+
+input-box ki height mobile ke hisab se adjust ki.
+
+*/
